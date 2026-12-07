@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self Evaluation — FY26 H2</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f5f7;
+      color: #1a1a2e;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: #0070f3;
+      color: white;
+      padding: 32px 36px;
+      border-radius: 10px 10px 0 0;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    header p {
+      margin-top: 6px;
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+
+    .meta-bar {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-top: none;
+      padding: 14px 36px;
+      display: flex;
+      gap: 40px;
+      font-size: 0.85rem;
+      color: #555;
+      border-radius: 0 0 10px 10px;
+      margin-bottom: 28px;
+    }
+
+    .meta-bar span strong {
+      color: #1a1a2e;
+    }
+
+    .goal-card {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      margin-bottom: 24px;
+      overflow: hidden;
+    }
+
+    .goal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      padding: 20px 28px;
+      background: #f8f9fb;
+      border-bottom: 1px solid #e8e8e8;
+      gap: 16px;
+    }
+
+    .goal-header-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .goal-number {
+      background: #0070f3;
+      color: white;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 20px;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    .goal-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #1a1a2e;
+      line-height: 1.4;
+    }
+
+    .goal-subtitle {
+      font-size: 0.8rem;
+      color: #777;
+      margin-top: 3px;
+    }
+
+    .goal-meta {
+      text-align: right;
+      font-size: 0.78rem;
+      color: #888;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .goal-meta .weight {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #0070f3;
+    }
+
+    .goal-body {
+      padding: 22px 28px;
+    }
+
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #0070f3;
+      margin-bottom: 10px;
+    }
+
+    .achievement-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .achievement-list li {
+      display: flex;
+      gap: 10px;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .achievement-list li::before {
+      content: "✓";
+      color: #0070f3;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .h1-note {
+      background: #f0f7ff;
+      border-left: 3px solid #0070f3;
+      padding: 14px 18px;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.88rem;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .h1-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .h1-tag {
+      background: #e8f0fe;
+      color: #0070f3;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.78rem;
+      color: #aaa;
+      margin-top: 36px;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Self Evaluation — FY26</h1>
+      <p>Software Asset Management · Period: Jul 1, 2026 – Dec 31, 2026</p>
+    </header>
+
+    <div class="meta-bar">
+      <span><strong>Period</strong>: H2 2026</span>
+      <span><strong>Function</strong>: Software Asset Management (SAM)</span>
+      <span><strong>Review Cycle</strong>: Annual</span>
+    </div>
+
+    <!-- Goal 1 -->
+    <div class="goal-card">
+      <div class="goal-header">
+        <div class="goal-header-left">
+          <span class="goal-number">Goal 1</span>
+          <div>
+            <div class="goal-title">Run the Business: Effectively Manage SW Portfolio</div>
+            <div class="goal-subtitle">Timely renewals · Financial accuracy · Stakeholder satisfaction</div>
+          </div>
+        </div>
+      </div>
+      <div class="goal-body">
+        <div class="section-label">Key Achievements</div>
+        <ul class="achievement-list">
+          <li>Successfully executed 7 software renewals: 4 for JFrog, 1 for Autodesk, 1 for Idera, and co-managed JetBrains &amp; GitLab renewals in collaboration with Danail — all delivered on time.</li>
+          <li>Received formal appreciation from finance colleagues Tobias and Julian, recognizing active involvement in finance topics — acknowledged with an appreciation award.</li>
+        </ul>
+
+        <div style="margin-top: 20px;">
+          <div class="section-label">Recognition</div>
+          <img src="sap-appreciate-award.png" alt="SAP Appreciate — Spotlight Award" style="width: 100%; border-radius: 10px; border: 1px solid #e0e0e0;" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Goal 2 -->
+    <div class="goal-card">
+      <div class="goal-header">
+        <div class="goal-header-left">
+          <span class="goal-number">Goal 2</span>
+          <div>
+            <div class="goal-title">Transform the Business: SW Governance &amp; NLT</div>
+            <div class="goal-subtitle">Cost savings · Contract optimization · Vendor negotiation</div>
+          </div>
+        </div>
+      </div>
+      <div class="goal-body">
+        <div class="section-label">Key Achievements</div>
+        <ul class="achievement-list">
+          <li>Actively driving the migration of JFrog contracts from Newton Square to SAP SE, which results in elimination of 6% sales tax — a direct and measurable cost saving.</li>
+          <li>Identified a billing inefficiency where shifting the renewal start date from December 20th to December 1st for contract consolidation triggered a publisher charge for 20 days ($9,733.00) already covered under the previous contract; proactively engaged with the publisher and GPO to dispute and eliminate the duplicate charge, securing it as a discount on the renewal quote.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Goal 3 -->
+    <div class="goal-card">
+      <div class="goal-header">
+        <div class="goal-header-left">
+          <span class="goal-number">Goal 3</span>
+          <div>
+            <div class="goal-title">Improve End User Experience: AI Chatbot — Joule Integration for SAM</div>
+            <div class="goal-subtitle">Stretch goal · One AI · RAG optimization</div>
+          </div>
+        </div>
+      </div>
+      <div class="goal-body">
+        <div class="section-label">Key Achievements</div>
+        <ul class="achievement-list">
+          <li>Successfully delivered on a stretch goal by implementing Joule for the entire SAM team, with updated work procedures already rolled out and actively in use.</li>
+          <li>Took ownership of content governance — volunteered to upload all work procedures to One AI to ensure the chatbot has accurate and up-to-date knowledge.</li>
+          <li>Developed a custom skill that converts work procedures into RAG-optimized documents, enabling more precise AI responses and improving the overall ROI of the Joule implementation.</li>
+          <li>Planning ahead for 2027: a library feature that will eliminate the manual upload dependency by directly fetching data from work procedures, further streamlining the solution.</li>
+        </ul>
+
+        <div style="margin-top: 20px;">
+          <div class="section-label">Stakeholder Feedback</div>
+          <img src="pdf-rag-optimizer-email.png" alt="Email feedback on PDF RAG Optimizer Skill" style="width: 100%; border-radius: 10px; border: 1px solid #e0e0e0;" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Goal 4 -->
+    <div class="goal-card">
+      <div class="goal-header">
+        <div class="goal-header-left">
+          <span class="goal-number">Goal 4</span>
+          <div>
+            <div class="goal-title">Transform the Business: Expand SWHub to Include PoC Governance</div>
+            <div class="goal-subtitle">Blueprint · Stakeholder alignment · 2027 readiness</div>
+          </div>
+        </div>
+      </div>
+      <div class="goal-body">
+        <div class="section-label">Key Achievements</div>
+        <ul class="achievement-list">
+          <li>Established the PoC trial structure with all participants, stakeholders, and governance boundaries clearly identified and aligned — ahead of schedule.</li>
+          <li>Completed knowledge transfer with the Easter team, ensuring full context and process understanding is in place.</li>
+          <li>Delivered a comprehensive blueprint covering end-to-end design flow, timeline, stakeholder mapping, and prerequisites, providing the delivery team with sufficient clarity to initiate build activities in 2027.</li>
+        </ul>
+
+        <div style="margin-top: 20px;">
+          <div class="section-label">Attached Plan</div>
+          <a href="sw-hub-poc-trail-flowchart-confirmed.html" target="_blank" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; background: #f0f7ff; border: 1.5px solid #0070f3; border-radius: 8px; text-decoration: none; color: #0070f3; font-size: 0.88rem; font-weight: 600;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0070f3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            SW Hub PoC Trail — Process Flowchart &amp; Blueprint
+            <span style="font-size: 0.75rem; color: #888; font-weight: 400;">View full plan →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- H1 Goals -->
+    <div class="goal-card">
+      <div class="goal-header">
+        <div class="goal-header-left">
+          <span class="goal-number">H1 Goals</span>
+          <div>
+            <div class="goal-title">First Half Goals — Aligned with Toni</div>
+            <div class="goal-subtitle">Academy · Learning · Corporate Citizenship · Strategic</div>
+          </div>
+        </div>
+      </div>
+      <div class="goal-body">
+        <div class="h1-note">
+          All H1 goals — Academy Member, Digital Roadshow/Wikish/Peer Learning, Corporate Citizen, P&amp;C Transformational, and L1 Strategic — were successfully completed, rated, and aligned with Toni.
+        </div>
+        <div class="h1-tags">
+          <span class="h1-tag">Academy Member</span>
+          <span class="h1-tag">Digital Roadshow / Wikish / Peer Learning</span>
+          <span class="h1-tag">Corporate Citizen</span>
+          <span class="h1-tag">P&amp;C Transformational</span>
+          <span class="h1-tag">L1 Strategic</span>
+        </div>
+      </div>
+    </div>
+
+    <footer>FY26 Self Evaluation · Software Asset Management</footer>
+
+  </div>
+</body>
+</html>
